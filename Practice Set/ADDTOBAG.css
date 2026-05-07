@@ -1,0 +1,31 @@
+.bag-button{
+  color:black;
+  background-color:rgb(84, 235, 84);
+  border:none;
+  border-radius:30px;
+  width:125px;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:15px;
+  padding-right:15px;
+}
+.wish-list{
+  border:solid black;
+  border-radius:20px;
+  width:200px;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:15px;
+  padding-right:15px;
+  text-transform: uppercase;
+}
+.add{
+  color:black;
+  background-color:rgb(84, 235, 84);
+  border:none;
+  border-radius:30px;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:45px;
+  padding-right:45px;
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Cricket Game</title>
+  <style>
+    body{
+      text-align:center;
+    }
+  </style>
+</head>
+<body>
+  <h1> Bat Ball Stump Game</h1>
+  <button onclick="const userChoiceMsf='You have choosen bat';let randomNum=Math.random()*3;
+  let computerChoice;
+  if(randomNum>0 && randomNum<=1){
+    computerChoice='Bat';
+  }
+  else if(randomNum>1 && randomNum<=2){
+    computerChoice='Bowl';
+  }
+    else{
+      computerChoice='Stump';
+    }
+    const computerChoiceMsg=('computer choice is ${computerChoice}');
+    let resultMsg;
+    if(computerChoice==='Bowl'){
+      resultMsg='user won';
+    }else if(computerChoice==='Bat'){
+      resultMsg=`it's a tie`;
+    }
+    else if(computerChoice==='Stump'){
+      resultMsg='Computer has won';
+    }
+    alert(`You have choosen bat. computer choice is ${computerChoice} and ${resultMsg}`);"
+    >Bat</button>
+
+  <!--For Bowl-->
+  <button onclick="randomNum=Math.random()*3;
+  if(randomNum>0 && randomNum<=1){
+    computerChoice='Bat';
+  }
+  else if(randomNum>1 && randomNum<=2){
+    computerChoice='Ball';
+  }
+    else{
+      computerChoice='Stump';
+    }
+    if(computerChoice==='Ball'){
+      resultMsg=`It's tie`;
+    }else if(computerChoice==='Bat'){
+      resultMsg=`Computer won`;
+    }
+    else if(computerChoice==='Stump'){
+      resultMsg='User won';
+    }
+    alert(`You have choosen ball. computer choice is ${computerChoice} and ${resultMsg}`)";
+    >Ball</button>
+
+    <!--for stump-->
+  <button 
+  onclick="randomNum=Math.random()*3;
+  if(randomNum>0 && randomNum<=1){
+    computerChoice='Bat';
+  }
+  else if(randomNum>1 && randomNum<=2){
+    computerChoice='Ball';
+  }
+    else{
+      computerChoice='Stump';
+    }
+    if(computerChoice==='Ball'){
+      resultMsg=`Computer has won`;
+    }else if(computerChoice==='Bat'){
+      resultMsg=`User Won`;
+    }
+    else if(computerChoice==='Stump'){
+      resultMsg=`It's tie`;
+    }
+    alert(`You have choosen stump. computer choice is ${computerChoice} and ${resultMsg}`)";
+  >Stump</button>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    let alarm = () => console.log(`Today is ${new Date()}`);
+    let timerId=setInterval(alarm, 1000);
+     setTimeout(() => {
+      clearInterval(timerId);
+    }, 5000);
+  </script>
+</body>
+</html>

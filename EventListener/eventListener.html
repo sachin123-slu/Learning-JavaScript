@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Event Listener</title>
+</head>
+<body>
+  <button id="my-button">Click me!</button>
+  <p id="Clicks"></p>
+  <script>
+    let button = document.querySelector('#my-button');
+    let output = document.querySelector('#Clicks');
+    let behaviour = () => {
+      output.innerText = "I am clicked";
+    };
+    let printDate = () => {
+      output.innerText += " | " + new Date().toLocaleString();
+    };
+    button.addEventListener('click', behaviour);
+    button.addEventListener('click', printDate);
+  </script>
+
+</body>
+</html>

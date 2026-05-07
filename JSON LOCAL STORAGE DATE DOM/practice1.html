@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Practice</title>
+</head>
+<body>
+  <h1 id="greeting"></h1>
+  <script>
+    function doGreeting(personName='Sachin'){   
+      let date = new Date();
+      console.log(date);
+      let hour = date.getHours();
+      let heading = document.querySelector("#greeting");
+      console.log(hour);
+      if (hour > 5 && hour < 12) {
+        heading.innerText = `Good Morning ${personName}`;
+      }
+      else if (hour > 12 && hour < 18) {
+        heading.innerText = `Good Afternoon ${personName}`;
+      }
+      else {
+        heading.innerText = `Good Night ${personName}`;
+      }
+    }
+    doGreeting();
+  </script>
+  
+</body>
+</html>

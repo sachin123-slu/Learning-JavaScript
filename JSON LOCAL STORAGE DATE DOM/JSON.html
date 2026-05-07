@@ -1,0 +1,47 @@
+<!-- JSON is JavaScript object notation  -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+  <title>Document</title>
+ </head>
+ <body>
+  <script>
+    // let product={
+    //   name:"T-shirt",
+    //   price:789,
+    //   rating:{
+    //     stars:4.5,
+    //     noOfReviews:453,
+    //   }
+    // }
+    // console.log(typeof product);
+    // console.log(product);
+    // let str=JSON.stringify(product);
+    // console.log(typeof str);
+    // console.log(str);
+
+
+    // let newProduct=JSON.parse(str);
+    // console.log(typeof newProduct);
+    // console.log(newProduct);
+
+    let product={
+    name:"T-shirt",
+    price:789,
+    rating:{
+      stars:4.5,
+      noOfReviews:453,
+      }
+    };
+
+    // localStorage.setItem('name','Sachin');
+    // localStorage.setItem('price','789');
+    localStorage.setItem('product',JSON.stringify(product));
+    let product2=JSON.parse(localStorage.getItem('product'));
+    console.log(product2);
+    localStorage.clear();
+
+  </script>
+  
+ </body>
+ </html>

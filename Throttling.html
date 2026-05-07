@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Throttle Example</title>
+
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f0f0;
+    }
+
+    #btn {
+      padding: 12px 24px;
+      font-size: 18px;
+      border: none;
+      border-radius: 6px;
+      background-color: #007BFF;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #btn:hover {
+      background-color: #0056b3;
+    }
+
+    #btn:disabled {
+      background-color: gray;
+      cursor: not-allowed;
+    }
+  </style>
+</head>
+
+<body>
+
+  <button id="btn">Click Me</button>
+
+  <script> 
+    const myThrottle = (fun, delay) => {
+      let isThrottled = false;
+
+      return function (...args) {
+        if (isThrottled) return;
+
+        isThrottled = true;
+        document.getElementById("btn").disabled = true;
+
+        fun.apply(this, args);
+
+        setTimeout(() => {
+          console.log("Button enabled again");
+          isThrottled = false;
+          document.getElementById("btn").disabled = false;
+        }, delay);
+      };
+    };
+
+    const throttledClick = myThrottle(() => {
+      console.log("Button Clicked 🚀");
+    }, 2000);
+
+    document.getElementById("btn").addEventListener("click", throttledClick);
+  </script>
+
+</body>
+</html>

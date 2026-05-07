@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Document</title>
+  <style>
+    .button-click{
+      font-size: 15px;
+      height:50px;
+      width:100px;
+      background-color: green;
+      color:white;
+      border:none;
+      border-radius: 20px;
+    }
+    .size-double{
+      font-size: 30px;
+      height:100px;
+      width:200px;
+    }
+  </style>
+</head>
+<body>
+  <button class="button-click";>click</button>
+  <script>
+      let buttonElement=document.querySelector('.button-click');
+      buttonElement.addEventListener('click',event=>setTimeout(doubleTheSize,2000))
+    function doubleTheSize(){
+      let buttonElement=document.querySelector('.button-click');
+      buttonElement.classList.add('size-double');
+    }
+  </script>
+  
+</body>
+</html>

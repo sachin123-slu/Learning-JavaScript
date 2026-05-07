@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>setTIMEOUT</title>
+</head>
+<body>
+  <script>
+    let alarm=()=>console.log(`have a nice day ${new Date()}`);
+    let timerId=setTimeout(alarm,3000);
+    console.log(`alarm set by timerID:${timerId}`);
+    clearTimeout(timerId);
+   let intervalId= setInterval(alarm,1000);
+   setTimeout(()=>clearInterval(intervalId),10000);
+
+  </script>
+  
+</body>
+</html>

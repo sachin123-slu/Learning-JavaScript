@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Document</title>
+</head>
+
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+  }
+
+  #input {
+    padding: 10px;
+    font-size: 16px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+</style>
+
+<body>
+
+  <input type="text" id="input" placeholder="Type something...">
+
+</body>
+
+<script>
+
+  let input=document.getElementById("input");
+
+
+  function debounce(fun,del){
+    let timer;
+    return function(...args){
+
+      clearTimeout(timer);
+      timer=setTimeout(()=>{
+        fun(...args)
+      },del)
+   
+    }
+  }
+
+  function handleSearch(search){
+    console.log("searching for ",search)
+  }
+
+  const debFun=debounce(handleSearch,1000);
+
+  input.addEventListener("input",(e)=>{
+    debFun(e.target.value)
+  })
+
+
+
+
+</script>
+
+</html>
